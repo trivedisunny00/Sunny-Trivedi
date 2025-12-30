@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- SEO Title & Description -->
+    <title>Sunny Trivedi | Tax Consultant & Accountant in Ahmedabad | GST, TDS & Bookkeeping</title>
+    <meta name="description" content="Expert Tax Consultant in Ahmedabad. Specializing in Accounting, Bookkeeping, GST Return Filing, TDS Returns, and Income Tax Preparation. Trusted financial guidance by Sunny Trivedi.">
+    <meta name="keywords" content="Tax Consultant Ahmedabad, GST Return Filing Ahmedabad, TDS Return Agent, Accounting Services Ahmedabad, Bookkeeping Expert, Income Tax Preparation, Tax Aarth, Sunny Trivedi, CA Services Gujarat">
+    <meta name="author" content="Sunny Trivedi">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph (For LinkedIn/WhatsApp Sharing) -->
+    <meta property="og:title" content="Sunny Trivedi - Tax & Accounting Expert Ahmedabad">
+    <meta property="og:description" content="Master in Accounting, Bookkeeping, GST & TDS Returns. Simplify your taxes with expert guidance in Ahmedabad.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:site_name" content="Sunny Trivedi - Tax Aarth">
+
+    <!-- Structured Data for Local Business (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AccountingService",
+      "name": "Sunny Trivedi - Tax Aarth",
+      "image": "",
+      "description": "Professional Tax Consultant and Accountant in Ahmedabad offering expert services in GST Returns, TDS Filing, Bookkeeping, and Financial Statement Preparation.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ahmedabad",
+        "addressRegion": "Gujarat",
+        "addressCountry": "IN"
+      },
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      "knowsAbout": [
+        "GST Return Filing",
+        "TDS Return Filing",
+        "Bookkeeping",
+        "Income Tax Preparation",
+        "Financial Auditing",
+        "Zoho Books",
+        "Tally Prime"
+      ]
+    }
+    </script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root {
+            --accent-color: #1B365D; /* Deep Navy Blue */
+            --accent-light: #2C4A7C;
+            --accent-gold: #C6A962; /* Burnt Gold for subtle highlights */
+            --bg-noise: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFAFA; /* Slightly off-white for better readability */
+            color: #1a1a1a;
+            overflow-x: hidden;
+            letter-spacing: -0.01em;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: -0.02em;
+        }
+
+        .text-accent { color: var(--accent-color); }
+        .bg-accent { background-color: var(--accent-color); }
+        .text-gold { color: var(--accent-gold); }
+        
+        .hover-bg-accent:hover {
+            background-color: var(--accent-light);
+        }
+
+        /* Subtle Noise Texture Overlay */
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+            opacity: 0.5;
+            background-image: var(--bg-noise);
+            mix-blend-mode: overlay;
+        }
+
+        /* Abstract Background Graphics */
+        .abstract-grid {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(rgba(27, 54, 93, 0.03) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(27, 54, 93, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            z-index: -1;
+            mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
+        }
+
+        /* Bento Grid Card */
+        .bento-card {
+            background: white;
+            border-radius: 1.25rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+            border: 1px solid rgba(0,0,0,0.04);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        /* Subtle Gradient Border on Hover */
+        .bento-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 1.25rem;
+            padding: 1px;
+            background: linear-gradient(135deg, rgba(27,54,93,0.1), rgba(198,169,98,0.2));
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px -10px rgba(27, 54, 93, 0.08);
+        }
+        
+        .bento-card:hover::after {
+            opacity: 1;
+        }
+
+        /* Staggered Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+            filter: blur(5px);
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+            filter: blur(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f8f8f8; }
+        ::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent-color); }
+        
+        /* Glassmorphism Utilities */
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255,255,255,0.5);
+        }
+    </style>
+</head>
+<body class="relative">
+    <div class="noise-overlay"></div>
+
+    <!-- Background Elements -->
+    <div class="fixed top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
+        <div class="abstract-grid"></div>
+        <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-gradient-to-b from-blue-50 to-transparent rounded-full opacity-60 blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+        <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-gradient-to-t from-gray-100 to-transparent rounded-full opacity-60 blur-3xl translate-y-1/3 -translate-x-1/3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-40 glass transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold tracking-tight text-accent font-serif">Sunny Trivedi<span class="text-gray-400">.</span></a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="text-sm font-medium text-gray-700 hover:text-accent transition-colors">About</a>
+                        <a href="#expertise" class="text-sm font-medium text-gray-700 hover:text-accent transition-colors">Expertise</a>
+                        <a href="#experience" class="text-sm font-medium text-gray-700 hover:text-accent transition-colors">Experience</a>
+                        <a href="#testimonials" class="text-sm font-medium text-gray-700 hover:text-accent transition-colors">Testimonials</a>
+                        <a href="#contact" class="px-5 py-2.5 rounded-full bg-accent text-white text-sm font-medium hover-bg-accent transition-all shadow-lg shadow-blue-900/20">Contact Me</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-accent focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white border-b border-gray-100" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-accent hover:bg-gray-50">About</a>
+                <a href="#expertise" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-accent hover:bg-gray-50">Expertise</a>
+                <a href="#experience" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-accent hover:bg-gray-50">Experience</a>
+                <a href="#testimonials" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-accent hover:bg-gray-50">Testimonials</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-accent font-bold">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="about" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="max-w-4xl reveal active">
+                <p class="text-accent font-semibold tracking-widest uppercase text-xs mb-6 flex items-center gap-3">
+                    <span class="w-12 h-[2px] bg-accent"></span> Based in Ahmedabad, India
+                </p>
+                <h1 class="text-6xl md:text-8xl font-bold leading-tight text-gray-900 mb-8 tracking-tight">
+                    Financial Clarity for <br>
+                    <span class="relative inline-block text-accent z-10">
+                        Strategic Growth
+                        <svg class="absolute w-[110%] h-4 -bottom-2 -left-1 text-gold opacity-80 -z-10" viewBox="0 0 200 9" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.00025 6.99997C25.7501 2.99999 83.2503 0.999975 125 6.99997C166.75 13 198 0.999974 198 0.999974" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path></svg>
+                    </span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 leading-relaxed mb-12 max-w-2xl font-light">
+                    <span class="font-medium text-gray-900">Sunny Trivedi</span>, a Founder, Financial Analyst, and Accounting & Tax Expert with <span class="text-accent font-semibold">5+ years</span> of experience in financial statement preparation, tax planning, budgeting, and auditing. Helping individuals and businesses achieve their financial goals with precision and expertise.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-5">
+                    <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-base font-bold rounded-lg text-white bg-accent hover:bg-blue-900 md:text-lg transition-all shadow-xl shadow-blue-900/20 hover:shadow-blue-900/30 hover:-translate-y-1 group">
+                        Let's Connect
+                        <i data-lucide="arrow-right" class="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#experience" class="inline-flex items-center justify-center px-8 py-4 border border-gray-200 text-base font-semibold rounded-lg text-gray-700 bg-white hover:bg-gray-50 md:text-lg transition-all hover:border-gray-300 hover:shadow-lg hover:-translate-y-1">
+                        View Experience
+                    </a>
+                </div>
+                
+                <!-- Quick Stats / Roles -->
+                <div class="mt-20 pt-10 border-t border-gray-200 grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="group cursor-default">
+                        <h3 class="text-3xl font-bold text-gray-900 group-hover:text-accent transition-colors">Founder</h3>
+                        <div class="h-1 w-12 bg-gray-200 mt-2 mb-2 group-hover:bg-gold transition-colors duration-500"></div>
+                        <p class="text-sm font-semibold text-gray-500 uppercase tracking-widest">Tax Aarth</p>
+                    </div>
+                    <div class="group cursor-default">
+                        <h3 class="text-3xl font-bold text-gray-900 group-hover:text-accent transition-colors">Auditor</h3>
+                        <div class="h-1 w-12 bg-gray-200 mt-2 mb-2 group-hover:bg-gold transition-colors duration-500"></div>
+                        <p class="text-sm font-semibold text-gray-500 uppercase tracking-widest">Freelance</p>
+                    </div>
+                    <div class="group cursor-default">
+                        <h3 class="text-3xl font-bold text-gray-900 group-hover:text-accent transition-colors">Expert</h3>
+                        <div class="h-1 w-12 bg-gray-200 mt-2 mb-2 group-hover:bg-gold transition-colors duration-500"></div>
+                        <p class="text-sm font-semibold text-gray-500 uppercase tracking-widest">Zoho & Xero & Tally Prime & Excel</p>
+                    </div>
+                    <div class="group cursor-default">
+                        <h3 class="text-3xl font-bold text-gray-900 group-hover:text-accent transition-colors">5+ Years</h3>
+                        <div class="h-1 w-12 bg-gray-200 mt-2 mb-2 group-hover:bg-gold transition-colors duration-500"></div>
+                        <p class="text-sm font-semibold text-gray-500 uppercase tracking-widest">Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-gray-900 text-white relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 30px 30px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-gray-800">
+                
+                <!-- Stat 1 -->
+                <div class="p-4 reveal">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2 font-serif flex justify-center items-baseline">
+                        <span class="counter" data-target="5">0</span>+
+                    </div>
+                    <p class="text-sm md:text-base text-gray-400 uppercase tracking-widest font-medium">Years of Experience</p>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="p-4 reveal delay-100">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2 font-serif flex justify-center items-baseline">
+                        <span class="counter" data-target="50">0</span>+
+                    </div>
+                    <p class="text-sm md:text-base text-gray-400 uppercase tracking-widest font-medium">Clients Served</p>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="p-4 reveal delay-200">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2 font-serif flex justify-center items-baseline">
+                        <span class="counter" data-target="100">0</span>%
+                    </div>
+                    <p class="text-sm md:text-base text-gray-400 uppercase tracking-widest font-medium">Accuracy & Compliance</p>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="p-4 reveal delay-300">
+                    <div class="text-4xl md:text-5xl font-bold text-white mb-2 font-serif flex justify-center items-baseline">
+                        <span class="counter" data-target="4">0</span>+
+                    </div>
+                    <p class="text-sm md:text-base text-gray-400 uppercase tracking-widest font-medium">Industry Verticals</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Skills Section (Bento Grid) -->
+    <section id="expertise" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-20 reveal">
+                <span class="text-accent text-sm font-bold tracking-widest uppercase mb-2 block">Our Expertise</span>
+                                        <!-- START: Industry Expertise Section -->
+            <div class="mt-8 mb-16">
+                <h3 class="text-3xl font-bold text-gray-900 mb-8 font-serif reveal">Industry Expertise</h3>
+                
+                <div class="flex flex-wrap justify-center gap-5">
+                    
+                    <!-- Item 1 -->
+                    <div class="reveal bg-white rounded-xl px-8 py-4 border border-gray-100 shadow-[0_4px_6px_-1px_rgba(0,0,0,0.02)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_40px_-10px_rgba(27,54,93,0.1)] hover:border-accent/30 cursor-default">
+                        <span class="text-gray-700 font-medium text-lg">Financial Services</span>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="reveal bg-white rounded-xl px-8 py-4 border border-gray-100 shadow-[0_4px_6px_-1px_rgba(0,0,0,0.02)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_40px_-10px_rgba(27,54,93,0.1)] hover:border-accent/30 cursor-default" style="transition-delay: 50ms;">
+                        <span class="text-gray-700 font-medium text-lg">Healthcare</span>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="reveal bg-white rounded-xl px-8 py-4 border border-gray-100 shadow-[0_4px_6px_-1px_rgba(0,0,0,0.02)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_40px_-10px_rgba(27,54,93,0.1)] hover:border-accent/30 cursor-default" style="transition-delay: 100ms;">
+                        <span class="text-gray-700 font-medium text-lg">Manufacturing</span>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="reveal bg-white rounded-xl px-8 py-4 border border-gray-100 shadow-[0_4px_6px_-1px_rgba(0,0,0,0.02)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_40px_-10px_rgba(27,54,93,0.1)] hover:border-accent/30 cursor-default" style="transition-delay: 150ms;">
+                        <span class="text-gray-700 font-medium text-lg">Retail & Consumer</span>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="reveal bg-white rounded-xl px-8 py-4 border border-gray-100 shadow-[0_4px_6px_-1px_rgba(0,0,0,0.02)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_40px_-10px_rgba(27,54,93,0.1)] hover:border-accent/30 cursor-default" style="transition-delay: 200ms;">
+                        <span class="text-gray-700 font-medium text-lg">Exporters</span>
+                    </div>
+
+                </div>
+            </div>
+            <!-- END: Industry Expertise Section -->       
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Comprehensive Financial Services</h2>
+                <p class="text-xl text-gray-600 font-light">Making taxation and accounting easy, accessible, and growth-oriented for every business and individual with accuracy and transparency.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-fr">
+                
+                <!-- Card 1: GST & Income Tax -->
+                <div class="bento-card p-10 flex flex-col reveal group">
+                    <div class="w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-accent group-hover:text-white transition-colors duration-300 shadow-sm border border-gray-100">
+                        <i data-lucide="receipt" class="text-accent group-hover:text-white w-7 h-7 transition-colors"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">GST & Income Tax</h3>
+                    <p class="text-gray-600 leading-relaxed">End-to-end GST and Income Tax solutions ensuring compliance, timely filing, and strategic planning to reduce tax liabilities.</p>
+                </div>
+
+                <!-- Card 2: Financial Statement Preparation -->
+                <div class="bento-card p-10 flex flex-col reveal group" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-accent group-hover:text-white transition-colors duration-300 shadow-sm border border-gray-100">
+                        <i data-lucide="file-bar-chart-2" class="text-accent group-hover:text-white w-7 h-7 transition-colors"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Financial Statements</h3>
+                    <p class="text-gray-600 leading-relaxed">Comprehensive profit & loss management, balance sheet finalization, and financial reporting that provides clear business insights.</p>
+                </div>
+
+                <!-- Card 3: Business Advisory -->
+                <div class="bento-card p-10 flex flex-col reveal group" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-accent group-hover:text-white transition-colors duration-300 shadow-sm border border-gray-100">
+                        <i data-lucide="trending-up" class="text-accent group-hover:text-white w-7 h-7 transition-colors"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Business Advisory</h3>
+                    <p class="text-gray-600 leading-relaxed">Expert guidance on budgeting, forecasting, and strategic financial decision-making for sustainable growth.</p>
+                </div>
+
+                <!-- Card 4: Accounting & Bookkeeping -->
+                <div class="bento-card p-10 flex flex-col reveal group" style="transition-delay: 300ms;">
+                    <div class="w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-accent group-hover:text-white transition-colors duration-300 shadow-sm border border-gray-100">
+                        <i data-lucide="book-open" class="text-accent group-hover:text-white w-7 h-7 transition-colors"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Accounting & Bookkeeping</h3>
+                    <p class="text-gray-600 leading-relaxed">Complete bookkeeping and accounting services including ledger management, reconciliation, and day-to-day financial record keeping using Tally Prime, Zoho, and Xero.</p>
+                </div>
+
+                <!-- Card 5: Personal Finance Planner -->
+                <div class="bento-card p-10 flex flex-col reveal group" style="transition-delay: 400ms;">
+                    <div class="w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-accent group-hover:text-white transition-colors duration-300 shadow-sm border border-gray-100">
+                        <i data-lucide="wallet" class="text-accent group-hover:text-white w-7 h-7 transition-colors"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Personal Finance Planner</h3>
+                    <p class="text-gray-600 leading-relaxed">Personalized financial planning services to help individuals manage savings, investments, and achieve their long-term financial goals.</p>
+                </div>
+
+                <!-- Card 6: Audit & Assurance -->
+                <div class="bento-card p-10 flex flex-col reveal group" style="transition-delay: 500ms;">
+                    <div class="w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-accent group-hover:text-white transition-colors duration-300 shadow-sm border border-gray-100">
+                        <i data-lucide="shield-check" class="text-accent group-hover:text-white w-7 h-7 transition-colors"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Audit & Assurance</h3>
+                    <p class="text-gray-600 leading-relaxed">Independent audit services ensuring accuracy, compliance, and stakeholder confidence in your financials.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section (Staggered Layout) -->
+    <section id="experience" class="py-24 relative bg-gray-50/30">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+             <div class="mb-20 text-center reveal">
+                <span class="text-accent text-sm font-bold tracking-widest uppercase mb-2 block">Career Journey</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Professional Experience</h2>
+                <div class="w-24 h-1.5 bg-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="space-y-16 relative">
+                <!-- Timeline Line -->
+                <div class="hidden md:block absolute left-1/2 top-4 bottom-0 w-0.5 bg-gradient-to-b from-blue-100 via-blue-200 to-transparent -translate-x-1/2 z-0"></div>
+
+                <!-- Experience Item 1 -->
+                <div class="group relative md:flex items-center justify-between reveal z-10">
+                    <!-- Left Side (Date & Title) -->
+                    <div class="md:w-[45%] md:text-right md:pr-16 mb-6 md:mb-0">
+                        <span class="inline-block px-4 py-1.5 bg-blue-50 text-accent text-xs font-bold rounded-full mb-3 shadow-sm border border-blue-100">Aug 2025 - Present</span>
+                        <h3 class="text-3xl font-bold text-gray-900 mb-1">Founder</h3>
+                        <h4 class="text-xl text-accent font-medium">Tax Aarth</h4>
+                    </div>
+                    
+                    <!-- Center Dot -->
+                    <div class="hidden md:flex absolute left-1/2 top-0 w-8 h-8 rounded-full bg-white border-[3px] border-accent shadow-[0_0_0_4px_rgba(27,54,93,0.1)] -translate-x-1/2 mt-2 items-center justify-center">
+                        <div class="w-2.5 h-2.5 bg-accent rounded-full"></div>
+                    </div>
+
+                    <!-- Right Side (Content) -->
+                    <div class="md:w-[45%] md:pl-16">
+                        <div class="bento-card p-8 border-l-[6px] border-l-accent hover:border-l-gold transition-colors duration-300">
+                            <p class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-4">Ahmedabad, Gujarat</p>
+                            <p class="text-accent font-medium mb-4 italic">Tax & Accounting Conusltancy</p>
+                            <ul class="space-y-4 text-gray-600 list-disc list-outside ml-4 text-base leading-relaxed">
+                                <li>Founded Tax Aarth with the vision of simplifying tax and accounting for individuals, startups, and growing businesses.</li>
+                                <li>Providing end-to-end GST, Income Tax, and Accounting solutions with accuracy and transparency.</li>
+                                <li>Helping clients stay compliant, save time, and reduce tax liabilities through expert advisory.</li>
+                                <li class="font-medium text-accent">Mission: To make taxation and accounting easy, accessible, and growth-oriented.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 2 (Ratnam) -->
+                <div class="group relative md:flex items-center justify-between flex-row-reverse reveal z-10">
+                    <div class="md:w-[45%] md:text-left md:pl-16 mb-6 md:mb-0">
+                        <span class="inline-block px-4 py-1.5 bg-gray-100 text-gray-600 text-xs font-bold rounded-full mb-3 shadow-sm border border-gray-200">April 2025 - Present</span>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-1">Fintax Manager</h3>
+                        <h4 class="text-xl text-gray-600 font-medium">Ratnam</h4>
+                    </div>
+                    
+                    <div class="hidden md:flex absolute left-1/2 top-0 w-6 h-6 rounded-full bg-white border-[3px] border-gray-300 shadow-sm -translate-x-1/2 mt-2 items-center justify-center group-hover:border-accent transition-colors"></div>
+
+                    <div class="md:w-[45%] md:pr-16">
+                        <div class="bento-card p-8">
+                            <p class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-2">Ahmedabad, Gujarat</p>
+                            <p class="text-accent font-medium mb-4 italic">Global Exports & Compliance</p>
+                            <ul class="space-y-3 text-gray-600 list-disc list-outside ml-4">
+                                <li>Managed export accounting operations for global trade, ensuring seamless multi-currency transactions.</li>
+                                <li>Oversaw compliance with international export documentation and trade regulations.</li>
+                                <li>Reconciled complex forex accounts and prepared financial reports for global stakeholders.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 3 (Premier Paving) -->
+                <div class="group relative md:flex items-center justify-between reveal z-10">
+                    <div class="md:w-[45%] md:text-right md:pr-16 mb-6 md:mb-0">
+                        <span class="inline-block px-4 py-1.5 bg-gray-100 text-gray-600 text-xs font-bold rounded-full mb-3 shadow-sm border border-gray-200">April 2025 - Present</span>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-1">Fintax Manager</h3>
+                        <h4 class="text-xl text-gray-600 font-medium">Premier Paving</h4>
+                    </div>
+                    
+                    <div class="hidden md:flex absolute left-1/2 top-0 w-6 h-6 rounded-full bg-white border-[3px] border-gray-300 shadow-sm -translate-x-1/2 mt-2 items-center justify-center group-hover:border-accent transition-colors"></div>
+
+                    <div class="md:w-[45%] md:pl-16">
+                        <div class="bento-card p-8">
+                            <p class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-2">UK Based (Remote)</p>
+                            <p class="text-accent font-medium mb-4 italic">Retail & Export Operations</p>
+                            <ul class="space-y-3 text-gray-600 list-disc list-outside ml-4">
+                                <li>Managed end-to-end financial operations for a UK-based retail and export paving company.</li>
+                                <li>Ensured strict adherence to VAT compliance and UK tax regulations.</li>
+                                <li>Handled inventory reconciliation for retail stocks and export shipments.</li>
+                                <li>Prepared detailed financial statements to support strategic decision-making in the UK market.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 4 (Orris Care) -->
+                <div class="group relative md:flex items-center justify-between flex-row-reverse reveal z-10">
+                    <div class="md:w-[45%] md:text-left md:pl-16 mb-6 md:mb-0">
+                        <span class="inline-block px-4 py-1.5 bg-gray-100 text-gray-600 text-xs font-bold rounded-full mb-3 shadow-sm border border-gray-200">Mar 2025 - Present</span>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-1">Freelancer</h3>
+                        <h4 class="text-xl text-gray-600 font-medium">Orris Care Private Limited</h4>
+                    </div>
+                    
+                    <div class="hidden md:flex absolute left-1/2 top-0 w-6 h-6 rounded-full bg-white border-[3px] border-gray-300 shadow-sm -translate-x-1/2 mt-2 items-center justify-center group-hover:border-accent transition-colors"></div>
+
+                    <div class="md:w-[45%] md:pr-16">
+                        <div class="bento-card p-8">
+                            <p class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-4">Ahmedabad, Gujarat</p>
+                            <p class="text-accent font-medium mb-4 italic"> Healthcare - Tech </p>
+                            <ul class="space-y-3 text-gray-600 list-disc list-outside ml-4">
+                                <li>Provided accounting services, including financial statement preparation, profit & loss management, and balance sheet finalization.</li>
+                                <li>Utilized Zoho software to manage financials, ensure accuracy, and drive business insights.</li>
+                                <li>Contributed to the financial health and growth of a healthcare-focused AI startup.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 5 (Techno Ventures) -->
+                <div class="group relative md:flex items-center justify-between reveal z-10">
+                    <div class="md:w-[45%] md:text-right md:pr-16 mb-6 md:mb-0">
+                        <span class="inline-block px-4 py-1.5 bg-gray-100 text-gray-600 text-xs font-bold rounded-full mb-3 shadow-sm border border-gray-200">Jan 2024 - Present</span>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-1">Freelancer</h3>
+                        <h4 class="text-xl text-gray-600 font-medium">Techno Ventures</h4>
+                    </div>
+                    
+                    <div class="hidden md:flex absolute left-1/2 top-0 w-6 h-6 rounded-full bg-white border-[3px] border-gray-300 shadow-sm -translate-x-1/2 mt-2 items-center justify-center group-hover:border-accent transition-colors"></div>
+
+                    <div class="md:w-[45%] md:pl-16">
+                        <div class="bento-card p-8">
+                            <p class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-2">Ahmedabad, Gujarat</p>
+                            <p class="text-accent font-medium mb-4 italic">Managing multiple Samsung Smart Cafés</p>
+                            <ul class="space-y-3 text-gray-600 list-disc list-outside ml-4">
+                                <li>Preparing and managing monthly/yearly reports of credit and debit notes based on promotional offers.</li>
+                                <li>Conducting monthly analysis of sales and purchase tax data for compliance.</li>
+                                <li>Preparing and reviewing customer and vendor ledgers for reconciliation.</li>
+                                <li>Assisting in Profit & Loss and Balance Sheet preparation for audit.</li>
+                                <li>Guiding junior accountants and resolving day-to-day queries.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 6 (Ashwin Fasteners) -->
+                <div class="group relative md:flex items-center justify-between flex-row-reverse reveal z-10">
+                    <div class="md:w-[45%] md:text-left md:pl-16 mb-6 md:mb-0">
+                        <span class="inline-block px-4 py-1.5 bg-gray-100 text-gray-600 text-xs font-bold rounded-full mb-3 shadow-sm border border-gray-200">Jan 2024 - July 2025</span>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-1">Senior Account Executive</h3>
+                        <h4 class="text-xl text-gray-600 font-medium">Ashwin Fasteners</h4>
+                    </div>
+                    
+                    <div class="hidden md:flex absolute left-1/2 top-0 w-6 h-6 rounded-full bg-white border-[3px] border-gray-300 shadow-sm -translate-x-1/2 mt-2 items-center justify-center group-hover:border-accent transition-colors"></div>
+
+                    <div class="md:w-[45%] md:pr-16">
+                        <div class="bento-card p-8">
+                            <p class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-4">Ahmedabad, Gujarat</p>
+                            <p class="text-accent font-medium mb-4 italic">Manufacturing Company</p>
+                            <p class="text-gray-600">Leading the accounting team, responsible for financial reporting, budgeting, forecasting, and compliance. Supervising junior accountants, preparing financial statements, and analyzing financial data to drive business decisions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience Item 7 (Devam Enterprise) -->
+                <div class="group relative md:flex items-center justify-between reveal z-10">
+                    <div class="md:w-[45%] md:text-right md:pr-16 mb-6 md:mb-0">
+                        <span class="inline-block px-4 py-1.5 bg-gray-100 text-gray-600 text-xs font-bold rounded-full mb-3 shadow-sm border border-gray-200">July 2020 - Jan 2024</span>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-1">Head Accountant</h3>
+                        <h4 class="text-xl text-gray-600 font-medium">Devam Enterprise</h4>
+                    </div>
+                    
+                    <div class="hidden md:flex absolute left-1/2 top-0 w-6 h-6 rounded-full bg-white border-[3px] border-gray-300 shadow-sm -translate-x-1/2 mt-2 items-center justify-center group-hover:border-accent transition-colors"></div>
+
+                    <div class="md:w-[45%] md:pl-16">
+                        <div class="bento-card p-8">
+                            <p class="text-gray-400 text-xs font-bold uppercase tracking-wider mb-4">Ahmedabad, Gujarat</p>
+                            <p class="text-accent font-medium mb-4 italic">Multiple Retail Stores</p>
+                            <p class="text-gray-600">Oversaw full-cycle accounting operations for over 3 years.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="py-20 bg-gray-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-accent opacity-20 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 font-serif">Education</h2>
+                    <p class="text-gray-400 text-lg mb-8">Building a strong foundation in commerce and accounting principles.</p>
+                    
+                    <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-colors">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-accent p-3 rounded-lg">
+                                <i data-lucide="graduation-cap" class="w-6 h-6 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Bachelor of Commerce (BCom)</h3>
+                                <p class="text-gray-300">Accounting</p>
+                                <div class="mt-4 flex items-center text-sm text-gray-400">
+                                    <i data-lucide="building-2" class="w-4 h-4 mr-2"></i>
+                                    Gujarat University
+                                </div>
+                                <div class="mt-2 flex items-center text-sm text-gray-400">
+                                    <i data-lucide="calendar" class="w-4 h-4 mr-2"></i>
+                                    March 2021 - January 2023
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reveal delay-100 flex justify-center">
+                    <!-- Decorative element related to growth/finance -->
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-accent blur-3xl opacity-30"></div>
+                        <div class="relative bg-white/10 p-8 rounded-2xl backdrop-blur-md border border-white/10 max-w-sm">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-10 h-10 rounded-full bg-green-500/20 flex items-center justify-center">
+                                    <i data-lucide="trending-up" class="w-5 h-5 text-green-400"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-300">Continuous Learning</p>
+                                    <p class="font-bold">Professional Development</p>
+                                </div>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="h-2 bg-white/20 rounded-full overflow-hidden">
+                                    <div class="h-full bg-accent w-3/4"></div>
+                                </div>
+                                <div class="flex justify-between text-xs text-gray-400">
+                                    <span>Practical Experience</span>
+                                    <span>Academic Foundation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 relative overflow-hidden">
+        <!-- Decorative Background Blur -->
+        <div class="absolute top-1/2 left-1/2 w-[800px] h-[800px] bg-blue-50/50 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 -z-10 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-20 reveal">
+                <span class="text-accent text-sm font-bold tracking-widest uppercase mb-2 block">Testimonials</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Trusted by Leaders</h2>
+                <p class="text-xl text-gray-600 font-light">Delivering financial clarity and strategic value to businesses across industries.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bento-card p-8 reveal hover:-translate-y-2 transition-transform duration-500 flex flex-col h-full bg-white">
+                    <div class="flex text-gold mb-6">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-8 flex-grow">"Sunny's expertise in Zoho and financial reporting transformed our operations. His attention to detail and proactive approach saved us countless hours and ensured we stayed compliant from day one."</p>
+                    <div class="flex items-center gap-4 mt-auto pt-6 border-t border-gray-100">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-blue-100 to-blue-50 flex items-center justify-center text-accent font-bold text-lg shadow-inner">DA</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 leading-tight">Divyam Agarwal</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide mt-1">Founder, Tech Startup</p>
+                        </div>
+                        <i data-lucide="quote" class="w-8 h-8 text-blue-100 ml-auto fill-current opacity-50"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bento-card p-8 reveal hover:-translate-y-2 transition-transform duration-500 flex flex-col h-full bg-white" style="transition-delay: 100ms;">
+                    <div class="flex text-gold mb-6">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-8 flex-grow">"Working with Sunny has been exceptional. He handles our GST filings and tax planning with remarkable accuracy. His modern, client-focused approach makes complex accounting feel simple."</p>
+                    <div class="flex items-center gap-4 mt-auto pt-6 border-t border-gray-100">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-blue-100 to-blue-50 flex items-center justify-center text-accent font-bold text-lg shadow-inner">MP</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 leading-tight">Maulik Parikh</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide mt-1">Business Owner, Retail Chain</p>
+                        </div>
+                        <i data-lucide="quote" class="w-8 h-8 text-blue-100 ml-auto fill-current opacity-50"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bento-card p-8 reveal hover:-translate-y-2 transition-transform duration-500 flex flex-col h-full bg-white" style="transition-delay: 200ms;">
+                    <div class="flex text-gold mb-6">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-8 flex-grow">"Sunny's guidance on financial statement preparation and budgeting has been invaluable for our growth. His deep understanding of accounting principles and dedication to client success sets him apart."</p>
+                    <div class="flex items-center gap-4 mt-auto pt-6 border-t border-gray-100">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-orange-100 to-orange-50 flex items-center justify-center text-orange-700 font-bold text-lg shadow-inner">PP</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 leading-tight">Pratik Panchal</h4>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide mt-1">Director, Manufacturing Company</p>
+                        </div>
+                        <i data-lucide="quote" class="w-8 h-8 text-orange-100 ml-auto fill-current opacity-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-gray-900 pt-24 pb-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 mb-20">
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Let's work together</h2>
+                    <p class="text-xl text-gray-400 mb-8 font-light leading-relaxed">
+                        Looking for a reliable partner to handle your taxes and accounting? Whether you're a startup or an individual, I'm here to help you achieve financial clarity.
+                    </p>
+                    
+                    <div class="space-y-8">
+                        <div>
+                            <h4 class="text-sm font-bold uppercase tracking-wider text-gray-500 mb-4">Direct Contact</h4>
+                            <a href="mailto:trivedisunny00@gmail.com" class="inline-flex items-center text-white text-xl font-semibold hover:text-accent transition-colors group mb-2">
+                                trivedisunny00@gmail.com
+                                <i data-lucide="arrow-up-right" class="ml-2 w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"></i>
+                            </a>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-8">
+                            <div>
+                                <h4 class="text-sm font-bold uppercase tracking-wider text-gray-500 mb-4">Social</h4>
+                                <ul class="space-y-3">
+                                    <li>
+                                        <a href="https://www.linkedin.com/in/sunnytrivedi-06348926a" target="_blank" class="text-gray-400 hover:text-white transition-colors flex items-center gap-2">
+                                            <div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center group-hover:bg-accent transition-colors">
+                                                <i data-lucide="linkedin" class="w-4 h-4"></i>
+                                            </div>
+                                            LinkedIn Profile
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-bold uppercase tracking-wider text-gray-500 mb-4">Location</h4>
+                                <p class="text-gray-400 flex items-start gap-3">
+                                    <div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center mt-[-4px]">
+                                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                    </div>
+                                    Ahmedabad, Gujarat,<br>India
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                                <!-- Contact Form -->
+                <div class="bg-gray-800/30 p-8 rounded-2xl border border-gray-700/50 backdrop-blur-sm">
+                    <h3 class="text-2xl font-bold text-white mb-6">Send a Message</h3>
+                    
+                    <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+                        
+                        <!-- Web3Forms Configuration -->
+                        <input type="hidden" name="access_key" value="d08a0b60-121c-4ba5-8239-9aac8574006c">
+                        <!-- Redirects to a success page after submission -->
+                        <input type="hidden" name="redirect" value="https://web3forms.com/success">
+                        <!-- Optional: Spam protection (HoneyPot) -->
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                        <!-- Row 1: First Name & Last Name -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="first_name" class="block text-sm font-medium text-gray-400 mb-2">First Name</label>
+                                <input type="text" name="first_name" id="first_name" required class="w-full bg-gray-900/80 border border-gray-700 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors" placeholder="Sunny">
+                            </div>
+                            <div>
+                                <label for="last_name" class="block text-sm font-medium text-gray-400 mb-2">Last Name</label>
+                                <input type="text" name="last_name" id="last_name" required class="w-full bg-gray-900/80 border border-gray-700 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors" placeholder="Trivedi">
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Email & Phone Number -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-400 mb-2">Email</label>
+                                <input type="email" name="email" id="email" required class="w-full bg-gray-900/80 border border-gray-700 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors" placeholder="email@example.com">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-400 mb-2">Phone No</label>
+                                <input type="tel" name="phone" id="phone" required class="w-full bg-gray-900/80 border border-gray-700 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors" placeholder="+91 98765 43210">
+                            </div>
+                        </div>
+
+                        <!-- Row 3: Message -->
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-400 mb-2">Message</label>
+                            <textarea name="message" id="message" required rows="4" class="w-full bg-gray-900/80 border border-gray-700 rounded-lg px-4 py-3 text-white placeholder-gray-600 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent transition-colors resize-none" placeholder="How can I help you with your taxes or accounting?"></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full bg-accent hover:bg-white hover:text-accent text-white font-bold py-4 rounded-lg transition-all shadow-lg shadow-blue-900/20 hover:shadow-xl transform hover:-translate-y-1 mt-2 cursor-pointer">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">© 2025 Sunny Trivedi. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="text-gray-500 hover:text-white text-sm">Privacy Policy</a>
+                    <a href="#" class="text-gray-500 hover:text-white text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Reveal Animation on Scroll
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        });
+
+        revealElements.forEach(element => {
+            revealObserver.observe(element);
+        });
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-md');
+                navbar.classList.replace('bg-white/90', 'bg-white/95');
+            } else {
+                navbar.classList.remove('shadow-md');
+                navbar.classList.replace('bg-white/95', 'bg-white/90');
+            }
+        });
+
+        // Smooth Scroll for Anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Counter Animation
+        const counters = document.querySelectorAll('.counter');
+        let hasAnimatedCounters = false;
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const duration = 1500; // 1.5 seconds animation duration (Medium Speed)
+                const frameDuration = 20; // Update every 20ms
+                const totalFrames = duration / frameDuration;
+                const increment = target / totalFrames;
+                
+                let currentCount = 0;
+                
+                const updateCounter = () => {
+                    currentCount += increment;
+                    
+                    if (currentCount < target) {
+                        counter.innerText = Math.ceil(currentCount);
+                        setTimeout(updateCounter, frameDuration);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                
+                updateCounter();
+            });
+        };
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting && !hasAnimatedCounters) {
+                animateCounters();
+                hasAnimatedCounters = true;
+            }
+        }, { threshold: 0.5 });
+
+        const statsSection = document.querySelector('.counter')?.closest('section');
+        if (statsSection) {
+            counterObserver.observe(statsSection);
+        }
+    </script>
+</body>
+</html>
